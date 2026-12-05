@@ -1,6 +1,11 @@
 import SwiftUI
 
 struct PaywallHeaderView: View {
+    // MARK: - Properties
+
+    let closeButtonTopInset: CGFloat
+    let onClose: () -> Void
+
     // MARK: - Layout
 
     private let artworkTopInset: CGFloat = 10
@@ -18,6 +23,11 @@ struct PaywallHeaderView: View {
             introduction
                 .padding(.horizontal, 28)
         }
+        .overlay(alignment: .topTrailing) {
+            closeButton
+                .padding(.top, closeButtonTopInset)
+                .padding(.trailing, 10)
+        }
     }
 
     // MARK: - Artwork
@@ -30,6 +40,20 @@ struct PaywallHeaderView: View {
             .padding(.top, artworkTopInset)
             .background(Color(.appWhite))
             .padding(.bottom, -artworkOverlap)
+    }
+
+    // MARK: - Close Button
+
+    private var closeButton: some View {
+        Button(action: onClose) {
+            Image(.paywallClose)
+                .resizable()
+                .frame(width: 32, height: 32)
+                .frame(width: 44, height: 44)
+                .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .accessibilityLabel(Text("paywall.accessibility.close"))
     }
 
     // MARK: - Introduction

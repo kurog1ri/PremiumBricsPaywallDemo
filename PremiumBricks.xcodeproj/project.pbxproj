@@ -8,9 +8,13 @@
 
 /* Begin PBXBuildFile section */
 		04D3171DE157265FC8ED79F6 /* PaywallViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F14BFD6DB7E3BBBDF1F732E5 /* PaywallViewModel.swift */; };
+		20001ADB26C2B0A6D09871DD /* PaywallFooterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF85AACACB2A4B3FEAB95488 /* PaywallFooterView.swift */; };
 		2C6C13B7AF8DA3F1EC7133DF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F8200D729E2AA8DA208AB85C /* Assets.xcassets */; };
 		362A228740346957122616C8 /* PaywallPlansView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47BE4397746225025DBD066F /* PaywallPlansView.swift */; };
+		491244CE81276F5A6D0CF05A /* PaywallLegalPageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAAAF0758CC4BFE2D01DE9AD /* PaywallLegalPageView.swift */; };
+		4A040C6B7C973DC1B5B168B4 /* PaywallAlert.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BEB94DBB8135894919EA73 /* PaywallAlert.swift */; };
 		4DEB683F0674C6744EFABE26 /* PaywallBenefit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BE034D539AAFDF688202F5D /* PaywallBenefit.swift */; };
+		5248B79876F53C480958200E /* PaywallLegalPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B0EF85AF9FB4BBB2327BA90 /* PaywallLegalPage.swift */; };
 		52DBFC13253B1B6A5CDD1209 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = A53C0564E5D34141E0D4A8A8 /* Localizable.xcstrings */; };
 		6B83F652F155AA7C4EFF6AF2 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 573D3FF32E6B9C32D90C73DC /* PaywallView.swift */; };
 		7BA6CAC0218373FF1738D0C1 /* PremiumBricksApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C88F5E5845E988CDE8D08FC1 /* PremiumBricksApp.swift */; };
@@ -22,6 +26,8 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		1B0EF85AF9FB4BBB2327BA90 /* PaywallLegalPage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PaywallLegalPage.swift; sourceTree = "<group>"; };
+		30BEB94DBB8135894919EA73 /* PaywallAlert.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PaywallAlert.swift; sourceTree = "<group>"; };
 		44CEE0CFA575809B174F059E /* PremiumBricks.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PremiumBricks.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		47BE4397746225025DBD066F /* PaywallPlansView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PaywallPlansView.swift; sourceTree = "<group>"; };
 		496C2B03949FFAE2D1C57099 /* Colors.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Colors.xcassets; sourceTree = "<group>"; };
@@ -31,7 +37,9 @@
 		6830ACDCA2DB3287C41A58F4 /* PaywallHeaderView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PaywallHeaderView.swift; sourceTree = "<group>"; };
 		69391BE1546FE0D10D2AA234 /* PaywallBenefitsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PaywallBenefitsView.swift; sourceTree = "<group>"; };
 		A53C0564E5D34141E0D4A8A8 /* Localizable.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		AF85AACACB2A4B3FEAB95488 /* PaywallFooterView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PaywallFooterView.swift; sourceTree = "<group>"; };
 		C88F5E5845E988CDE8D08FC1 /* PremiumBricksApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PremiumBricksApp.swift; sourceTree = "<group>"; };
+		EAAAF0758CC4BFE2D01DE9AD /* PaywallLegalPageView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PaywallLegalPageView.swift; sourceTree = "<group>"; };
 		F14BFD6DB7E3BBBDF1F732E5 /* PaywallViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PaywallViewModel.swift; sourceTree = "<group>"; };
 		F554AD579699586251D271E5 /* SubscriptionPlan.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SubscriptionPlan.swift; sourceTree = "<group>"; };
 		F8200D729E2AA8DA208AB85C /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -61,7 +69,9 @@
 		2E83C550BADBB1D411185793 /* Models */ = {
 			isa = PBXGroup;
 			children = (
+				30BEB94DBB8135894919EA73 /* PaywallAlert.swift */,
 				5BE034D539AAFDF688202F5D /* PaywallBenefit.swift */,
+				1B0EF85AF9FB4BBB2327BA90 /* PaywallLegalPage.swift */,
 				F554AD579699586251D271E5 /* SubscriptionPlan.swift */,
 			);
 			name = Models;
@@ -101,7 +111,9 @@
 			isa = PBXGroup;
 			children = (
 				69391BE1546FE0D10D2AA234 /* PaywallBenefitsView.swift */,
+				AF85AACACB2A4B3FEAB95488 /* PaywallFooterView.swift */,
 				6830ACDCA2DB3287C41A58F4 /* PaywallHeaderView.swift */,
+				EAAAF0758CC4BFE2D01DE9AD /* PaywallLegalPageView.swift */,
 				55651C9283643F76C7BFDB78 /* PaywallPlanCard.swift */,
 				47BE4397746225025DBD066F /* PaywallPlansView.swift */,
 			);
@@ -204,6 +216,10 @@
 				362A228740346957122616C8 /* PaywallPlansView.swift in Sources */,
 				B81377A1D8D74CE0418AC9DC /* SubscriptionPlan.swift in Sources */,
 				04D3171DE157265FC8ED79F6 /* PaywallViewModel.swift in Sources */,
+				20001ADB26C2B0A6D09871DD /* PaywallFooterView.swift in Sources */,
+				4A040C6B7C973DC1B5B168B4 /* PaywallAlert.swift in Sources */,
+				491244CE81276F5A6D0CF05A /* PaywallLegalPageView.swift in Sources */,
+				5248B79876F53C480958200E /* PaywallLegalPage.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

@@ -5,6 +5,7 @@ struct PaywallPlansView: View {
 
     let selectedPlan: SubscriptionPlan
     let onSelect: (SubscriptionPlan) -> Void
+    let onContinue: () -> Void
 
     @ScaledMetric(relativeTo: .body) private var actionFontSize = 17.0
 
@@ -22,20 +23,26 @@ struct PaywallPlansView: View {
                 }
             }
 
-            actionLabel
+            primaryAction
         }
     }
 
     // MARK: - Primary Action
 
-    private var actionLabel: some View {
-        Text(selectedPlan.actionTitle)
-            .font(.system(size: actionFontSize, weight: .semibold))
-            .foregroundStyle(Color(.appWhite))
-            .multilineTextAlignment(.center)
-            .padding(.vertical, 16)
-            .padding(.horizontal, 20)
-            .frame(maxWidth: .infinity, minHeight: 54)
-            .background(Color(.appBlue), in: RoundedRectangle(cornerRadius: 12))
+    private var primaryAction: some View {
+        let shape = RoundedRectangle(cornerRadius: 12)
+
+        return Button(action: onContinue) {
+            Text(selectedPlan.actionTitle)
+                .font(.system(size: actionFontSize, weight: .semibold))
+                .foregroundStyle(Color(.appWhite))
+                .multilineTextAlignment(.center)
+                .padding(.vertical, 16)
+                .padding(.horizontal, 20)
+                .frame(maxWidth: .infinity, minHeight: 54)
+                .background(Color(.appBlue), in: shape)
+                .contentShape(shape)
+        }
+        .buttonStyle(.plain)
     }
 }

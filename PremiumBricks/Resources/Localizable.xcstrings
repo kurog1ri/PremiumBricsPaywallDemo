@@ -12,6 +12,61 @@
         }
       }
     },
+    "paywall.alert.close": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Closing the paywall was simulated."
+          }
+        }
+      }
+    },
+    "paywall.alert.monthlyPurchase": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You started the 7-day Monthly trial in this demo."
+          }
+        }
+      }
+    },
+    "paywall.alert.ok": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        }
+      }
+    },
+    "paywall.alert.restore": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "There are no purchases to restore in this demo."
+          }
+        }
+      }
+    },
+    "paywall.alert.yearlyPurchase": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You selected the Yearly subscription in this demo."
+          }
+        }
+      }
+    },
     "paywall.benefit.cancellation.subtitle": {
       "extractionState": "manual",
       "localizations": {
@@ -173,6 +228,39 @@
           "stringUnit": {
             "state": "translated",
             "value": "Terms of Use"
+          }
+        }
+      }
+    },
+    "paywall.legal.done": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
+          }
+        }
+      }
+    },
+    "paywall.legal.privacyPolicy": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This page contains a placeholder privacy policy for the Premium Bricks demo."
+          }
+        }
+      }
+    },
+    "paywall.legal.termsOfUse": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This page contains placeholder terms of use for the Premium Bricks demo."
           }
         }
       }
