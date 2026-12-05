@@ -271,7 +271,7 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "A curated crate of LEGO pieces, delivered to your door every month."
+            "value": "A curated crate of LEGO pieces, delivered\nto your door every month."
           }
         }
       }
