@@ -1,30 +1,23 @@
 # Premium Bricks
 
-Premium Bricks is a single-screen SwiftUI paywall built from a Figma design for an iOS engineering test task. The paywall appears immediately when the app launches.
+Premium Bricks is a single-screen SwiftUI paywall based on a Figma design. Purchase, restore, and legal actions are simulated. The app uses system frameworks only.
+
+## Screenshots
+
+| Monthly | Yearly |
+| :---: | :---: |
+| <img src="docs/screenshots/monthly.jpg" width="260" alt="Paywall with Monthly selected and the Start Free Trial button"> | <img src="docs/screenshots/yearly.jpg" width="260" alt="Paywall with Yearly selected and the Continue button"> |
 
 ## Run locally
 
-1. Open `PremiumBricks.xcodeproj` in Xcode 26 or later.
-2. Select the `PremiumBricks` scheme and an iPhone simulator running iOS 16 or later.
-3. Press **Run** (`⌘R`).
-
-The app uses SwiftUI and Combine, with no external packages.
+Open `PremiumBricks.xcodeproj` in Xcode 26 or later and run the `PremiumBricks` scheme on an iPhone simulator. The app targets iOS 16 and later and opens directly to the paywall.
 
 ## Architecture
 
-The paywall uses MVVM. `PaywallViewModel` owns the selected plan and determines the simulated purchase result. `PaywallView` renders that state and manages alert and sheet presentation. The `Components` and `Models` folders keep the layout and paywall data easy to find within `Features/Paywall`. Images, named colors, and localized strings live in `Resources`.
-
-MVVM keeps plan selection and purchase simulation independent of the screen layout while keeping the structure small enough for a single feature.
-
-## Scope and assumptions
-
-The assignment specifies the Figma layout and simulated interactions. It leaves the default selection, mock responses, and legal content up to the implementation.
-
-- **Monthly** is selected on launch. Switch to **Yearly** to see the primary button change from **Start Free Trial** to **Continue**. Each button shows a plan-specific confirmation.
-- **Restore Purchases** shows a simulated empty result. **×** confirms a simulated close and leaves the paywall available so the other actions can be tested.
-- **Terms of Use** and **Privacy Policy** open sheets with sample legal copy.
-- All actions respond immediately. The demo omits loading and error states, and it has no StoreKit integration.
+I chose **MVVM** to keep plan selection and purchase simulation independent of the layout. `PaywallViewModel` owns the selected plan and returns the simulated purchase result. `PaywallView` renders that state, composes the UI components, and presents alerts and sheets.
 
 ## AI assistance
 
-Codex assisted with the SwiftUI implementation, project organization, and simulator checks. During debugging, Xcode traced a SwiftUI warning to the original alert binding, which published a ViewModel change while SwiftUI dismissed the alert. Moving presentation state into the view addressed that cause. Both plan alerts, Restore Purchases, and the close alert were exercised on iPhone 18 Pro after the fix.
+- I delegated the SwiftUI layout, project organization, and initial simulator checks to Codex. I provided my iOS development skills to guide folder structure, typed asset usage, and localization.
+- I checked the layout and interactions in the simulator against Figma and reviewed each iteration before approving its commit.
+- The first AI-generated alert binding updated the ViewModel during a SwiftUI view update. We fixed the warning by moving alert presentation state into the view.
