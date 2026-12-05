@@ -5,6 +5,8 @@ struct PaywallView: View {
 
     @StateObject private var viewModel = PaywallViewModel()
     @State private var legalPage: PaywallLegalPage?
+    @State private var activeAlert: PaywallAlert?
+    @State private var isAlertPresented = false
 
     // MARK: - Body
 
@@ -18,11 +20,11 @@ struct PaywallView: View {
             PaywallLegalPageView(page: page)
         }
         .alert(
-            Text(viewModel.activeAlert?.title ?? "paywall.title"),
-            isPresented: isAlertPresented,
-            presenting: viewModel.activeAlert
+            Text(activeAlert?.title ?? "paywall.title"),
+            isPresented: $isAlertPresented,
+            presenting: activeAlert
         ) { _ in
-            Button("paywall.alert.ok", role: .cancel, action: viewModel.dismissAlert)
+            Button("paywall.alert.ok", role: .cancel) {}
         } message: { alert in
             Text(alert.message)
         }
@@ -35,7 +37,7 @@ struct PaywallView: View {
             VStack(spacing: 24) {
                 VStack(spacing: 20) {
                     PaywallHeaderView(closeButtonTopInset: headerTopInset) {
-                        viewModel.present(.close)
+                        showAlert(.close)
                     }
 
                     PaywallBenefitsView(benefits: PaywallBenefit.all)
@@ -46,11 +48,11 @@ struct PaywallView: View {
                     PaywallPlansView(
                         selectedPlan: viewModel.selectedPlan,
                         onSelect: viewModel.select,
-                        onContinue: viewModel.continueWithSelectedPlan
+                        onContinue: { showAlert(viewModel.continueWithSelectedPlan()) }
                     )
 
                     PaywallFooterView(
-                        onRestore: { viewModel.present(.restore) },
+                        onRestore: { showAlert(.restore) },
                         onTerms: { legalPage = .terms },
                         onPrivacy: { legalPage = .privacy }
                     )
@@ -66,11 +68,9 @@ struct PaywallView: View {
 
     // MARK: - Alert Presentation
 
-    private var isAlertPresented: Binding<Bool> {
-        Binding(
-            get: { viewModel.activeAlert != nil },
-            set: { if !$0 { viewModel.dismissAlert() } }
-        )
+    private func showAlert(_ alert: PaywallAlert) {
+        activeAlert = alert
+        isAlertPresented = true
     }
 }
 
